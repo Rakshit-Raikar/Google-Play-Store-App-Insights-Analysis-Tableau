@@ -2,7 +2,10 @@
 
 Analysis of 9,600+ Google Play Store apps to find what drives an app's success: ratings, installs, pricing and user engagement. The results are presented as interactive dashboards in **Tableau** and **Power BI**.
 
-![Tableau dashboard](images/tableau_dashboard.png)
+<p align="center">
+  <img src="Tableau Dashboard.png" alt="Google Play store App Insights Tableau Dashboard" width="1000">
+</p>
+
 
 ## Business problem
 
