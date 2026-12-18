@@ -72,28 +72,17 @@ A mobile app company wants to know:
 - Keep app size small where possible.
 - Design for the "Everyone" audience by default.
 
-## Dashboards
-
-**Tableau:** [View on Tableau Public](ADD-TABLEAU-PUBLIC-LINK)
-
-**Power BI:** see the `.pbix` file in this repo.
-
-![Power BI dashboard](images/powerbi_dashboard.png)
-
-Both dashboards include KPI cards, top categories by installs, top apps, the free vs paid split, content rating mix and the app size distribution, with filters for Category, Type and Content Rating.
 
 ## Repository structure
 
 ```
 ├── dataset/
-│   └── googleplaystore.xlsx
-├── tableau/
-│   └── 
-├── powerbi/
-│   └── App_Insights.pbix
-├── images/
-│   ├── tableau_dashboard.png
-│   └── powerbi_dashboard.png
+│   └── googleplaystore.csv
+│   └── googleplaystore_user_reviews.csv
+│   └── license.txt
+├── App Insights(PowerBI).docx
+├── App_Insights.twbx
+├── Tableau dashboard.png
 └── README.md
 ```
 
