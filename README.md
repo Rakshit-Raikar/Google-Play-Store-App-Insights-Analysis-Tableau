@@ -85,10 +85,10 @@ Both dashboards include KPI cards, top categories by installs, top apps, the fre
 ## Repository structure
 
 ```
-├── data/
+├── dataset/
 │   └── googleplaystore.xlsx
 ├── tableau/
-│   └── App_Insights.twbx
+│   └── 
 ├── powerbi/
 │   └── App_Insights.pbix
 ├── images/
